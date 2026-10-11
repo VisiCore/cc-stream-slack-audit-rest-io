@@ -27,7 +27,7 @@ jobs:
     name: Validate pack structure
     permissions:
       contents: read
-    uses: dryvist/.github/.github/workflows/_cribl-pack-validate.yml@main
+    uses: dryvist/.github/.github/workflows/_cribl-pack-validate.yml@1f09b25303a04bf276087348059671728ffea50a # v1.13.2
     with:
       pack_type: stream
       test_suite_owner: dryvist
